@@ -1,5 +1,6 @@
 ##  Welcome to the 1dv610_L3 wiki!
 
+### Contents
 
 * [Game Rules](https://github.com/AnnaMalmgren/1dv610_L3/wiki/Game-Rules)
 
