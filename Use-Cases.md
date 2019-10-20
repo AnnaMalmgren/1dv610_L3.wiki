@@ -10,7 +10,7 @@ A user is authenticated. Ex. UC1, UC3 from [LoginSystem use cases](https://githu
 ### Main Scenario
 1. Starts when a user wants to start game.
 2. System asks if user wants to start new game.
-3. User enter that he/she wants to start new game.
+3. User enter that user wants to start new game.
 4. System starts game (see Use Case 2 Play Game). 
 
 ## Use Case 2 Play Game
@@ -40,7 +40,7 @@ UC 1 Start Game
 
 ## Use Case 3 Quit Game
 ### Preconditions 
-User has started a game UC1 Start Game.
+User has started a game UC1 Start Game or UC2 Play Game
 ### Main Scenario
 1. Starts when user wants to quit game.
 2. System asks if user wants to quit game.
