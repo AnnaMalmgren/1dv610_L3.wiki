@@ -1,3 +1,5 @@
+### Test Report
+[Test Report](https://github.com/AnnaMalmgren/1dv610_L3/wiki/Test-Report)
 
 ## Test Case 1.1 Navigate to site
 Make sure one can't play game when not logged in.
