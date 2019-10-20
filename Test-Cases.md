@@ -80,10 +80,10 @@ Make sure game can be played with different outcomes.
 2.1d Dealer wins over player by getting a score higher than the dealers but lower than 21.
 ![DealerWinsOverPlayer](https://user-images.githubusercontent.com/42740175/67164532-e6c97480-f37b-11e9-8c2b-a4bc6851c13b.png)
 
-2.1e Dealer wins dealer score == player score 
+2.1e Dealer wins, dealer score equals player score 
 ![sameScore](https://user-images.githubusercontent.com/42740175/67164577-6f481500-f37c-11e9-9d9b-2054d557eca3.png)
 
-2.1f Player wins by having more than four cards and a score lower than 21.
+2.1f Player wins by having five cards and a score lower than 21.
 ![PlayerWinCards](https://user-images.githubusercontent.com/42740175/67164571-5c354500-f37c-11e9-89a0-2b4742e5689d.png)
 
 ## Test Case 2.2 Refresh Page New Game
