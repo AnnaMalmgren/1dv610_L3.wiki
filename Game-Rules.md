@@ -18,7 +18,7 @@ After getting the two initial cards the player can chose to get more cards. When
 
 ### Cards scores:
 A deck of 52 cards is used.
-Card 2-10 has the same score as the number of the card ex. card two of spades has a score of 2. Knight has score 11, Queen 12 and King 13. Aces can be either 1 or 14 depending on whats more favorably for the player.
+Cards with faces 2-10 has the same score as the number of the card ex. card two of spades has a score of 2. Knight has score 11, Queen 12 and King 13. Aces can be either 1 or 14 depending on whats more favorably for the player.
 
 
 
