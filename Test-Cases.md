@@ -11,6 +11,7 @@ Make sure one can't play game when not logged in.
 * Login form is shown
 * Time and date is shown
 
+![loginPage](https://user-images.githubusercontent.com/42740175/67164369-065f9d80-f37a-11e9-8585-51656eadf43b.png)
 
 ## Test Case 1.2 Login
 Make sure start new game button is displayed when logged in.
@@ -26,6 +27,8 @@ Make sure start new game button is displayed when logged in.
 * Text "Welcome to Card Game 21!" and "To start a new game press new game!" is shown.
 * Button New Game is shown.
 
+![loggedinStartPage](https://user-images.githubusercontent.com/42740175/67164353-e9c36580-f379-11e9-8397-68437d06fdcd.png)
+
 ## 1.3 Start game
 Make sure game starts correct
 
@@ -37,6 +40,8 @@ Make sure game starts correct
 * Text "Your Hand" is shown.
 * Textrepresentation of two cards are shown.
 * Text "Your score is: "and the sum of the the cards are shown.
+
+![startGame](https://user-images.githubusercontent.com/42740175/67164402-66564400-f37a-11e9-878c-6354d2201e3b.png)
 
 
 ## 2.1 Play Game 
