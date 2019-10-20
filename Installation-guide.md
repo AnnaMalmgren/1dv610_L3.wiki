@@ -2,9 +2,25 @@
 
 * Clone or fork the project.
 
-* Download and setup XAMPP [Ex XAMPP](https://sourceforge.net/projects/xampp/)
+* Download and setup XAMPP [XAMPP Download link](https://sourceforge.net/projects/xampp/)
 
 * Place the project folder in folder xampp/htdocs
 
-### DB
-Open php my admin 
+* In XAMPP Control Panel start Apache and MYSQL.
+
+### DB MYSQL
+In XAMPP Control Panel click on MYSQL Admin, phpMyAdmin should open.
+Create a new database. In the new database create a table "users". It should conatin:
+ ``` 
+`id` int(11) NOT NULL,
+ `username` varchar(255) NOT NULL,
+ `password` longtext NOT NULL,
+ `created_at` timestamp NOT NULL DEFAULT current_timestamp() 
+```
+Create table "auth_users" in the same database.  It should contain:
+```
+  `id` int(11) NOT NULL,
+  `authUsername` varchar(255) NOT NULL,
+  `passwordHash` longtext NOT NULL,
+  `expireDate` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
+```
