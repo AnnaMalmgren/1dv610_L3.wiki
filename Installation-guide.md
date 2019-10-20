@@ -25,7 +25,7 @@ Add table "auth_users" in the same database.  It should contain:
   `expireDate` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
 ```
 
-In project folder `1DV610_L3/mode/DAL` in an IDE and create a file named `dbsettings.php` see the file `dbsettings.php.template` in the same folder to know what `dbsettings.php` should contain. In `1DV610_L3/mode/DAL/DBHandler.php´ replace `require_once("dbproduction.php");` with `require_once("dbsettings.php");` 
+In project folder `1DV610_L3/mode/DAL` and create a file named `dbsettings.php` see the file `dbsettings.php.template` in the same folder to know what `dbsettings.php` should contain. In `1DV610_L3/mode/DAL/DBHandler.php´ replace `require_once("dbproduction.php");` with `require_once("dbsettings.php");` 
 
 ## Start
 For the project to work in localhost go to index.php in the project folder and remove or comment out `ini_set('session.cookie_secure', 'On');`.
