@@ -1,6 +1,6 @@
 ## Uses Cases LoginSystem Component
 
-* see [Use Cases Login system](https://github.com/dntoll/1dv610/blob/master/assignments/A2_resources/UseCases.md)
+* see course page [Use Cases Login system](https://github.com/dntoll/1dv610/blob/master/assignments/A2_resources/UseCases.md)
 
 ## Use Cases CardGame component
 
