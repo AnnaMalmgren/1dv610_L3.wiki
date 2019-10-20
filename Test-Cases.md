@@ -55,10 +55,15 @@ Make sure game can be played with different outcomes.
 
 ## Game Results: 
 2.1a Player wins by getting score 21
+
 2.1b Player get busted busted (getting score higher than 21)
+
 2.1c Player wins over dealer by getting a score higher than the dealers but lower than 21.
+
 2.1d Dealer wins over player by getting a score higher than the dealers but lower than 21.
+
 2.1e Dealer wins dealer score == player score 
+
 2.1f Player wins by having more than four cards and a score lower than 21.
 
 ## Output
