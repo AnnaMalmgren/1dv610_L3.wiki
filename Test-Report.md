@@ -5,8 +5,11 @@
 
 Test | UC 1 | UC 2 | UC 3 | Comments
 --- | --- | --- | --- | ---
-TC 1.1 | | | |
-TC 1.2 | | | |
-TC 2.1 | | | |
-TC 3.1 | | | |
-Coverage/Success | | | |
+TC 1.1 | 1/OK | | |
+TC 1.2 | 1/OK | | |
+TC 1.3 | 1/OK | | |
+TC 2.1 | |6/OK | |
+TC 2.2 | | 1/OK| |
+TC 2.3 | | - | | Fails, card is added when refreshing page. 
+TC 3.1 | | | 1/OK|
+Coverage/Success |3/OK | 7/OK |1/OK |
