@@ -7,5 +7,5 @@
 
 * [Test Cases](https://github.com/AnnaMalmgren/1dv610_L3/wiki/Test-Cases)
 
-### Test Rapport
+* [Test Report](https://github.com/AnnaMalmgren/1dv610_L3/wiki/Test-Report)
 
