@@ -8,7 +8,7 @@ Test | UC 1 | UC 2 | UC 3 | Comments
 TC 1.1 | 1/OK | | |
 TC 1.2 | 1/OK | | |
 TC 1.3 | 1/OK | | |
-TC 2.1 | |6/OK | | Tests different game outcomes
+TC 2.1 | |6/OK | | Tests different game outcomes, All Ok.
 TC 2.2 | | 1/OK| |
 TC 2.3 | | - | | Fails, card is added when refreshing page. 
 TC 3.1 | | | 1/OK|
