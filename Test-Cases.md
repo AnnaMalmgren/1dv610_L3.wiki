@@ -52,14 +52,31 @@ Make sure game can be played with different outcomes.
 * Use button "Hit" to get a card and use button "stand" when you want to stop and dealer should take his cards. Play until you've tested the game results listed below. 
 
 ## Game Results: 
-* Player wins direct by getting score 21
+* Player wins by getting score 21
 * Player get busted busted (getting score higher than 21)
-* Player wins over dealer by getting a score higher than the deales but lower than 21.
-* Dealer wins over player by getting a score higher than the deales but lower than 21.
-* Delear wins dealer score == player score 
+* Player wins over dealer by getting a score higher than the dealers but lower than 21.
+* Dealer wins over player by getting a score higher than the dealers but lower than 21.
+* Dealer wins dealer score == player score 
 * Player wins by having more than four cards and a score lower than 21.
 
 ## Output
+1. Player Wins by getting 21
+![playerGet21](https://user-images.githubusercontent.com/42740175/67164473-1cba2900-f37b-11e9-9577-4c5c709305db.png)
+
+2. Player get busted
+![playerBusted](https://user-images.githubusercontent.com/42740175/67164488-5ee36a80-f37b-11e9-8c2d-de62db8102f2.png)
+
+3. Player wins over dealer by getting a score higher than the dealers but lower than 21.
+![PlayerWinsOverDealer](https://user-images.githubusercontent.com/42740175/67164507-acf86e00-f37b-11e9-8444-9484e96a2386.png)
+
+4. Dealer wins over player by getting a score higher than the dealers but lower than 21.
+![DealerWinsOverPlayer](https://user-images.githubusercontent.com/42740175/67164532-e6c97480-f37b-11e9-8c2b-a4bc6851c13b.png)
+
+5. Dealer wins dealer score == player score 
+![sameScore](https://user-images.githubusercontent.com/42740175/67164577-6f481500-f37c-11e9-9d9b-2054d557eca3.png)
+
+6. Player wins by having more than four cards and a score lower than 21.
+![PlayerWinCards](https://user-images.githubusercontent.com/42740175/67164571-5c354500-f37c-11e9-89a0-2b4742e5689d.png)
 
 
 ## Test Case 3.1 Quit Game
@@ -71,7 +88,9 @@ Make sure game is ended when quit game is chosen.
 
 ### Output
 * "New Game" button is shown.
-* Feedback "Thank you for playing!" is shown.
+* Feedback "Thank you for playing!" is shown
+
+![QuitGame](https://user-images.githubusercontent.com/42740175/67164601-8f77d400-f37c-11e9-8210-c35b864fb099.png)
 
 
 
