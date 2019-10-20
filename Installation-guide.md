@@ -28,6 +28,6 @@ Add table "auth_users" in the same database.  It should contain:
 In project folder `1DV610_L3/model/DAL` add a file named `dbsettings.php` see the file `dbsettings.php.template` in the same folder to know what `dbsettings.php` should contain. In `1DV610_L3/model/DAL/DBHandler.php` replace `require_once("dbproduction.php");` with `require_once("dbsettings.php");` 
 
 ## Start
-For the project to work in localhost go to index.php in the project folder and remove or comment out `ini_set('session.cookie_secure', 'On');`.
+For the project to work on localhost go to index.php in the project folder and remove or comment out `ini_set('session.cookie_secure', 'On');`.
 
 Open browser and navigate to "http://localhost/1dv610_L3/". 
