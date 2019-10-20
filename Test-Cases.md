@@ -35,7 +35,8 @@ Make sure start new game button is displayed when logged in.
 Make sure game starts correct
 
 ### Input
-* Test Case 1.1
+* Test Case 1.2
+* Click on button "New Game"
 
 ### Output
 * Buttons "Hit", "Stand" and "Quit" are shown.
