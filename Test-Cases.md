@@ -35,7 +35,7 @@ Make sure start new game button is displayed when logged in.
 Make sure game starts correct
 
 ### Input
-* Test Case 1.2
+* Test Case 1.2 Login
 * Click on button "New Game"
 
 ### Output
