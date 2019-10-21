@@ -19,7 +19,7 @@ Make sure one can't play game when not logged in.
 Make sure start new game button is displayed when logged in.
 
 ### Input
-* Test Case 1.1
+* Test Case 1.1 Navigate to site
 * Enter username Admin
 * Enter password Password
 
@@ -52,12 +52,12 @@ Make sure game can be played with different outcomes.
 
 ## input
 * Test Case 1.3 Start Game
-* Use button "Hit" to get a card and use button "stand" when you want to stop and dealer should take his cards. Play until you've tested the game results listed below. 
+* Use button "Hit" to get a card and use button "Stand" when you want to stop and dealer should take his cards. Play until you've tested the game results listed below. 
 
 ## Game Results: 
 2.1a Player wins by getting score 21
 
-2.1b Player get busted busted (getting score higher than 21)
+2.1b Player get busted (getting score higher than 21)
 
 2.1c Player wins over dealer by getting a score higher than the dealers but lower than 21.
 
